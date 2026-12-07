@@ -1,5 +1,5 @@
 # Cybersecurity--Home-Lab-
-Hands-on cyber home lab documneting network trafiic analysis, wireshark investigations, and practical security exercises. 
+Hands-on cybersecurity home lab documenting network traffic analysis, Wireshark investigations, and practical security exercises.
 # Cybersecurity Home Lab
 
 ## About This Project
