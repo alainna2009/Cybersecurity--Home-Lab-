@@ -56,4 +56,5 @@ Large numbers of Echo Requests directed toward multiple IP addresses may indicat
 
 ## 8. Evidence
 
-Screenshots of the Wireshark ICMP packet capture will be included in this section.
+Redacted screenshots of the Wireshark ICMP packet capture are included in this repository.
+
